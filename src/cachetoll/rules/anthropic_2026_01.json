@@ -1,0 +1,72 @@
+{
+  "rulepack_id": "anthropic-prompt-caching-2026-01",
+  "effective_date": "2026-01-15",
+  "source_url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+  "models": {
+    "claude-sonnet-4-5": {
+      "model_id": "claude-sonnet-4-5",
+      "provider": "anthropic",
+      "min_cacheable_tokens": 1024,
+      "max_breakpoints": 4,
+      "lookback_blocks": 20,
+      "base_input_nanodollars_per_token": 3000,
+      "write_5m_bps": 12500,
+      "write_1h_bps": 20000,
+      "read_bps": 1000,
+      "ttl_5m_seconds": 300,
+      "ttl_1h_seconds": 3600
+    },
+    "claude-opus-4-5": {
+      "model_id": "claude-opus-4-5",
+      "provider": "anthropic",
+      "min_cacheable_tokens": 4096,
+      "max_breakpoints": 4,
+      "lookback_blocks": 20,
+      "base_input_nanodollars_per_token": 5000,
+      "write_5m_bps": 12500,
+      "write_1h_bps": 20000,
+      "read_bps": 1000,
+      "ttl_5m_seconds": 300,
+      "ttl_1h_seconds": 3600
+    },
+    "claude-haiku-4-5": {
+      "model_id": "claude-haiku-4-5",
+      "provider": "anthropic",
+      "min_cacheable_tokens": 4096,
+      "max_breakpoints": 4,
+      "lookback_blocks": 20,
+      "base_input_nanodollars_per_token": 1000,
+      "write_5m_bps": 12500,
+      "write_1h_bps": 20000,
+      "read_bps": 1000,
+      "ttl_5m_seconds": 300,
+      "ttl_1h_seconds": 3600
+    },
+    "claude-3-7-sonnet": {
+      "model_id": "claude-3-7-sonnet",
+      "provider": "anthropic",
+      "min_cacheable_tokens": 1024,
+      "max_breakpoints": 4,
+      "lookback_blocks": 20,
+      "base_input_nanodollars_per_token": 3000,
+      "write_5m_bps": 12500,
+      "write_1h_bps": 20000,
+      "read_bps": 1000,
+      "ttl_5m_seconds": 300,
+      "ttl_1h_seconds": 3600
+    },
+    "unit-1x-model": {
+      "model_id": "unit-1x-model",
+      "provider": "anthropic",
+      "min_cacheable_tokens": 1024,
+      "max_breakpoints": 4,
+      "lookback_blocks": 20,
+      "base_input_nanodollars_per_token": 1000,
+      "write_5m_bps": 12500,
+      "write_1h_bps": 20000,
+      "read_bps": 1000,
+      "ttl_5m_seconds": 300,
+      "ttl_1h_seconds": 3600
+    }
+  }
+}

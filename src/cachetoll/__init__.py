@@ -1,0 +1,90 @@
+"""CacheToll: Offline prompt-cache cost simulator, optimal mixed-TTL breakpoint compiler, and AST linter."""
+
+from cachetoll.bench.suite import build_mixed_ttl_workload, run_benchmark
+from cachetoll.lint.ast_linter import lint_path, lint_source
+from cachetoll.models import (
+    BaselineComparison,
+    BenchCaseResult,
+    BenchSummary,
+    BreakpointAssignment,
+    CachePolicy,
+    CalibrationStatus,
+    LintFinding,
+    LintReport,
+    LintTier,
+    ModelCacheRule,
+    ObservedUsage,
+    OptimalityStatus,
+    OptimizationReport,
+    PromptBlock,
+    ReplayReport,
+    RequestReplayOutcome,
+    RulePack,
+    TraceRequest,
+    TTLTier,
+)
+from cachetoll.opt.optimizer import (
+    compare_policy_regression,
+    enumerate_legal_policies,
+    optimize_exhaustive,
+    optimize_workload,
+)
+from cachetoll.rules.loader import (
+    UnsupportedModelError,
+    get_model_rule,
+    list_supported_models,
+    load_default_rulepack,
+    load_rulepack_from_path,
+)
+from cachetoll.sim.replay import (
+    PolicyValidationError,
+    extract_observed_policy,
+    load_trace_jsonl,
+    nanodollars_to_usd_str,
+    replay_trace,
+    validate_policy,
+)
+
+__version__ = "0.1.0"
+
+__all__ = [
+    "BaselineComparison",
+    "BenchCaseResult",
+    "BenchSummary",
+    "BreakpointAssignment",
+    "CachePolicy",
+    "CalibrationStatus",
+    "LintFinding",
+    "LintReport",
+    "LintTier",
+    "ModelCacheRule",
+    "ObservedUsage",
+    "OptimalityStatus",
+    "OptimizationReport",
+    "PolicyValidationError",
+    "PromptBlock",
+    "ReplayReport",
+    "RequestReplayOutcome",
+    "RulePack",
+    "TTLTier",
+    "TraceRequest",
+    "UnsupportedModelError",
+    "__version__",
+    "build_mixed_ttl_workload",
+    "compare_policy_regression",
+    "enumerate_legal_policies",
+    "extract_observed_policy",
+    "get_model_rule",
+    "lint_path",
+    "lint_source",
+    "list_supported_models",
+    "load_default_rulepack",
+    "load_rulepack_from_path",
+    "load_trace_jsonl",
+    "nanodollars_to_usd_str",
+    "optimize_exhaustive",
+    "optimize_workload",
+    "replay_trace",
+    "run_benchmark",
+    "validate_policy",
+]
